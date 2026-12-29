@@ -42,7 +42,7 @@ DIRECT_ONLY = False
 TEST_MODE = os.environ.get("TEST_MODE", "").strip().lower() in {"1", "true", "yes"}
 
 CURRENCY = "PLN"
-MIN_DISCOUNT_PERCENT = 25          # alert, gdy cena jest o tyle % niższa od średniej
+MIN_DISCOUNT_PERCENT = 15          # alert, gdy cena jest o tyle % niższa od średniej
 MIN_HISTORY = 12                   # tyle wcześniejszych pomiarów przed pierwszym alertem
 HISTORY_LIMIT = 120                # maks. wpisów na trasę (4 dziennie = ok. 30 dni)
 REALERT_DROP_PERCENT = 5           # ponowny alert, gdy cena spadła o kolejne tyle %
