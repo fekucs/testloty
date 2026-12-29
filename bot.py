@@ -8,6 +8,7 @@ import math
 import os
 import re
 import sys
+import time
 from dataclasses import asdict, dataclass
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
@@ -22,8 +23,17 @@ from notify import send_telegram
 # =============================================================================
 # KONFIGURACJA (edytuj tutaj)
 # =============================================================================
-ORIGINS = ["WAW", "KRK"]           # lotniska wylotu (IATA)
-DESTINATIONS = ["BCN", "ROM"]      # lotniska lub miasta przylotu (IATA)
+ORIGINS = ["WAW", "KRK", "KTW", "GDN", "WRO", "POZ"]  # lotniska wylotu (IATA)
+DESTINATIONS = [                   # lotniska lub miasta przylotu (IATA)
+    # popularne
+    "BCN", "ROM", "MIL", "LON", "PAR", "MAD", "LIS", "ATH",
+    "PRG", "VIE", "ALC", "AGP", "NAP", "DUB", "BUD",
+    # podróżnicze
+    "FNC", "KEF", "FAO", "OPO", "PMI",
+]
+EXCLUDED_AIRPORTS = {"WMI"}        # kod WAW w API obejmuje też Modlin
+REQUEST_DELAY_SECONDS = 0.5        # maks. 120 zapytań/min (limit API: 600/min)
+MAX_RUN_SECONDS = 720              # potem kończymy i zapisujemy (patrz timeout-minutes)
 DEPARTURE_MONTHS: list[str] = []   # np. ["2027-03", "2027-04"]; [] = bez filtra
 ONE_WAY = True                     # False = w obie strony
 DIRECT_ONLY = False
@@ -139,6 +149,7 @@ def fetch_offers(
     if month:
         params["departure_at"] = month
 
+    time.sleep(REQUEST_DELAY_SECONDS)
     response = session.get(API_URL, params=params, timeout=(5, 20))
     response.raise_for_status()
     payload = response.json()
@@ -155,7 +166,7 @@ def fetch_offers(
         raise RuntimeError("API: pole 'data' nie jest listą")
     offers = [o for o in map(parse_offer, data) if o]
     if len(offers) < len(data):
-        log.info("%s-%s: pominięto %d niepełnych/przeterminowanych ofert",
+        log.debug("%s-%s: pominięto %d niepełnych/przeterminowanych ofert",
                  origin, destination, len(data) - len(offers))
     return offers
 
@@ -260,7 +271,7 @@ def process_route(state: dict, route: str, offer: Offer, now: datetime,
     result = None
 
     if avg is None:
-        log.info("%s: %.0f PLN, zbieram historię (%d/%d)",
+        log.debug("%s: %.0f PLN, zbieram historię (%d/%d)",
                  route, offer.price, len(history) + 1, MIN_HISTORY)
     else:
         discount = discount_percent(offer.price, avg)
@@ -294,7 +305,8 @@ def cheapest_offer(session: requests.Session, origin: str, destination: str) -> 
         for month in DEPARTURE_MONTHS or [None]
         for offer in fetch_offers(session, origin, destination, month)
     ]
-    return min(offers, key=lambda o: o.price, default=None)
+    allowed = (o for o in offers if o.origin_airport not in EXCLUDED_AIRPORTS)
+    return min(allowed, key=lambda o: o.price, default=None)
 
 
 FETCH_ERRORS = (requests.RequestException, RuntimeError, ValueError)
@@ -346,10 +358,17 @@ def run(secrets: Secrets) -> int:
     now = datetime.now(timezone.utc)
     prune_alerts(state["alerts"], now)
     pairs = route_pairs()
-    failed = sent = unsent = 0
+    failed = sent = unsent = checked = 0
+    started = time.monotonic()
 
     try:
         for origin, destination in pairs:
+            if time.monotonic() - started > MAX_RUN_SECONDS:
+                log.warning("Limit czasu: pominięte trasy: %d", len(pairs) - checked)
+                break
+            checked += 1
+            if checked % 20 == 0:
+                log.info("Postęp: %d/%d (%.0f s)", checked, len(pairs), time.monotonic() - started)
             try:
                 cheapest = cheapest_offer(session, origin, destination)
             except FETCH_ERRORS as exc:
@@ -358,7 +377,7 @@ def run(secrets: Secrets) -> int:
                 log.warning("%s-%s: %s", origin, destination, exc)
                 continue
             if cheapest is None:
-                log.info("%s-%s: brak ofert w cache", origin, destination)
+                log.debug("%s-%s: brak ofert w cache", origin, destination)
                 continue
             result = process_route(state, route_key(origin, destination), cheapest, now, secrets)
             sent += result == "sent"
