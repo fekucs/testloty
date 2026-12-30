@@ -26,6 +26,19 @@
     "return_transfers": 0,
     "origin_airport": "WAW",
     "destination_airport": "BCN"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
+    "origin": "WAW",
+    "destination": "BCN",
+    "price": 117.0,
+    "airline": "W6",
+    "departure_at": "2027-01-20T06:20:00+01:00",
+    "return_at": null,
+    "transfers": 0,
+    "return_transfers": 0,
+    "origin_airport": "WAW",
+    "destination_airport": "BCN"
    }
   ],
   "WAW-ROM|OW|any|all": [
@@ -44,6 +57,19 @@
    },
    {
     "checked_at": "2026-12-29T23:42:58+00:00",
+    "origin": "WAW",
+    "destination": "ROM",
+    "price": 97.0,
+    "airline": "W4",
+    "departure_at": "2027-01-13T21:25:00+01:00",
+    "return_at": null,
+    "transfers": 0,
+    "return_transfers": 0,
+    "origin_airport": "WAW",
+    "destination_airport": "FCO"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
     "origin": "WAW",
     "destination": "ROM",
     "price": 97.0,
@@ -82,6 +108,19 @@
     "return_transfers": 0,
     "origin_airport": "WAW",
     "destination_airport": "BGY"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
+    "origin": "WAW",
+    "destination": "MIL",
+    "price": 76.0,
+    "airline": "W6",
+    "departure_at": "2027-01-15T05:35:00+01:00",
+    "return_at": null,
+    "transfers": 0,
+    "return_transfers": 0,
+    "origin_airport": "WAW",
+    "destination_airport": "BGY"
    }
   ],
   "WAW-LON|OW|any|all": [
@@ -100,6 +139,19 @@
    },
    {
     "checked_at": "2026-12-29T23:42:58+00:00",
+    "origin": "WAW",
+    "destination": "LON",
+    "price": 107.0,
+    "airline": "W6",
+    "departure_at": "2027-01-29T06:00:00+01:00",
+    "return_at": null,
+    "transfers": 0,
+    "return_transfers": 0,
+    "origin_airport": "WAW",
+    "destination_airport": "LTN"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
     "origin": "WAW",
     "destination": "LON",
     "price": 107.0,
@@ -138,6 +190,19 @@
     "return_transfers": 0,
     "origin_airport": "WAW",
     "destination_airport": "ORY"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
+    "origin": "WAW",
+    "destination": "PAR",
+    "price": 122.0,
+    "airline": "W6",
+    "departure_at": "2027-03-18T10:50:00+01:00",
+    "return_at": null,
+    "transfers": 0,
+    "return_transfers": 0,
+    "origin_airport": "WAW",
+    "destination_airport": "ORY"
    }
   ],
   "WAW-MAD|OW|any|all": [
@@ -156,6 +221,19 @@
    },
    {
     "checked_at": "2026-12-29T23:42:58+00:00",
+    "origin": "WAW",
+    "destination": "MAD",
+    "price": 113.0,
+    "airline": "W6",
+    "departure_at": "2027-01-29T14:35:00+01:00",
+    "return_at": null,
+    "transfers": 0,
+    "return_transfers": 0,
+    "origin_airport": "WAW",
+    "destination_airport": "MAD"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
     "origin": "WAW",
     "destination": "MAD",
     "price": 113.0,
@@ -194,6 +272,19 @@
     "return_transfers": 0,
     "origin_airport": "WAW",
     "destination_airport": "LIS"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
+    "origin": "WAW",
+    "destination": "LIS",
+    "price": 215.0,
+    "airline": "W6",
+    "departure_at": "2027-02-03T05:35:00+01:00",
+    "return_at": null,
+    "transfers": 1,
+    "return_transfers": 0,
+    "origin_airport": "WAW",
+    "destination_airport": "LIS"
    }
   ],
   "WAW-PRG|OW|any|all": [
@@ -212,6 +303,19 @@
    },
    {
     "checked_at": "2026-12-29T23:42:58+00:00",
+    "origin": "WAW",
+    "destination": "PRG",
+    "price": 164.0,
+    "airline": "W6",
+    "departure_at": "2027-02-14T05:35:00+01:00",
+    "return_at": null,
+    "transfers": 1,
+    "return_transfers": 0,
+    "origin_airport": "WAW",
+    "destination_airport": "PRG"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
     "origin": "WAW",
     "destination": "PRG",
     "price": 164.0,
@@ -250,6 +354,19 @@
     "return_transfers": 0,
     "origin_airport": "WAW",
     "destination_airport": "VIE"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
+    "origin": "WAW",
+    "destination": "VIE",
+    "price": 125.0,
+    "airline": "FR",
+    "departure_at": "2027-04-18T19:10:00+02:00",
+    "return_at": null,
+    "transfers": 0,
+    "return_transfers": 0,
+    "origin_airport": "WAW",
+    "destination_airport": "VIE"
    }
   ],
   "WAW-ALC|OW|any|all": [
@@ -268,6 +385,19 @@
    },
    {
     "checked_at": "2026-12-29T23:42:58+00:00",
+    "origin": "WAW",
+    "destination": "ALC",
+    "price": 106.0,
+    "airline": "FR",
+    "departure_at": "2027-02-24T12:15:00+01:00",
+    "return_at": null,
+    "transfers": 0,
+    "return_transfers": 0,
+    "origin_airport": "WAW",
+    "destination_airport": "ALC"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
     "origin": "WAW",
     "destination": "ALC",
     "price": 106.0,
@@ -306,6 +436,19 @@
     "return_transfers": 0,
     "origin_airport": "WAW",
     "destination_airport": "AGP"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
+    "origin": "WAW",
+    "destination": "AGP",
+    "price": 80.0,
+    "airline": "FR",
+    "departure_at": "2027-01-08T20:25:00+01:00",
+    "return_at": null,
+    "transfers": 0,
+    "return_transfers": 0,
+    "origin_airport": "WAW",
+    "destination_airport": "AGP"
    }
   ],
   "WAW-NAP|OW|any|all": [
@@ -324,6 +467,19 @@
    },
    {
     "checked_at": "2026-12-29T23:42:58+00:00",
+    "origin": "WAW",
+    "destination": "NAP",
+    "price": 104.0,
+    "airline": "FR",
+    "departure_at": "2027-02-15T09:00:00+01:00",
+    "return_at": null,
+    "transfers": 0,
+    "return_transfers": 0,
+    "origin_airport": "WAW",
+    "destination_airport": "NAP"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
     "origin": "WAW",
     "destination": "NAP",
     "price": 104.0,
@@ -362,6 +518,19 @@
     "return_transfers": 0,
     "origin_airport": "WAW",
     "destination_airport": "DUB"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
+    "origin": "WAW",
+    "destination": "DUB",
+    "price": 254.0,
+    "airline": "W6",
+    "departure_at": "2027-02-03T05:35:00+01:00",
+    "return_at": null,
+    "transfers": 1,
+    "return_transfers": 0,
+    "origin_airport": "WAW",
+    "destination_airport": "DUB"
    }
   ],
   "WAW-BUD|OW|any|all": [
@@ -380,6 +549,19 @@
    },
    {
     "checked_at": "2026-12-29T23:42:58+00:00",
+    "origin": "WAW",
+    "destination": "BUD",
+    "price": 88.0,
+    "airline": "W6",
+    "departure_at": "2027-01-15T08:10:00+01:00",
+    "return_at": null,
+    "transfers": 0,
+    "return_transfers": 0,
+    "origin_airport": "WAW",
+    "destination_airport": "BUD"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
     "origin": "WAW",
     "destination": "BUD",
     "price": 88.0,
@@ -418,6 +600,19 @@
     "return_transfers": 0,
     "origin_airport": "WAW",
     "destination_airport": "FNC"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
+    "origin": "WAW",
+    "destination": "FNC",
+    "price": 317.0,
+    "airline": "W6",
+    "departure_at": "2027-03-01T16:35:00+01:00",
+    "return_at": null,
+    "transfers": 1,
+    "return_transfers": 0,
+    "origin_airport": "WAW",
+    "destination_airport": "FNC"
    }
   ],
   "WAW-KEF|OW|any|all": [
@@ -441,6 +636,19 @@
     "price": 242.0,
     "airline": "W6",
     "departure_at": "2027-02-01T20:50:00+01:00",
+    "return_at": null,
+    "transfers": 0,
+    "return_transfers": 0,
+    "origin_airport": "WAW",
+    "destination_airport": "KEF"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
+    "origin": "WAW",
+    "destination": "REK",
+    "price": 221.0,
+    "airline": "W6",
+    "departure_at": "2027-02-24T20:45:00+01:00",
     "return_at": null,
     "transfers": 0,
     "return_transfers": 0,
@@ -474,6 +682,19 @@
     "return_transfers": 0,
     "origin_airport": "WAW",
     "destination_airport": "FAO"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
+    "origin": "WAW",
+    "destination": "FAO",
+    "price": 272.0,
+    "airline": "W6",
+    "departure_at": "2027-02-11T17:45:00+01:00",
+    "return_at": null,
+    "transfers": 1,
+    "return_transfers": 0,
+    "origin_airport": "WAW",
+    "destination_airport": "FAO"
    }
   ],
   "WAW-OPO|OW|any|all": [
@@ -492,6 +713,19 @@
    },
    {
     "checked_at": "2026-12-29T23:42:58+00:00",
+    "origin": "WAW",
+    "destination": "OPO",
+    "price": 164.0,
+    "airline": "W6",
+    "departure_at": "2027-01-11T05:35:00+01:00",
+    "return_at": null,
+    "transfers": 1,
+    "return_transfers": 0,
+    "origin_airport": "WAW",
+    "destination_airport": "OPO"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
     "origin": "WAW",
     "destination": "OPO",
     "price": 164.0,
@@ -530,6 +764,19 @@
     "return_transfers": 0,
     "origin_airport": "WAW",
     "destination_airport": "PMI"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
+    "origin": "WAW",
+    "destination": "PMI",
+    "price": 199.0,
+    "airline": "W6",
+    "departure_at": "2027-04-08T15:40:00+02:00",
+    "return_at": null,
+    "transfers": 0,
+    "return_transfers": 0,
+    "origin_airport": "WAW",
+    "destination_airport": "PMI"
    }
   ],
   "KRK-BCN|OW|any|all": [
@@ -548,6 +795,19 @@
    },
    {
     "checked_at": "2026-12-29T23:42:58+00:00",
+    "origin": "KRK",
+    "destination": "BCN",
+    "price": 73.0,
+    "airline": "W6",
+    "departure_at": "2027-03-01T15:25:00+01:00",
+    "return_at": null,
+    "transfers": 0,
+    "return_transfers": 0,
+    "origin_airport": "KRK",
+    "destination_airport": "BCN"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
     "origin": "KRK",
     "destination": "BCN",
     "price": 73.0,
@@ -586,6 +846,19 @@
     "return_transfers": 0,
     "origin_airport": "KRK",
     "destination_airport": "CIA"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
+    "origin": "KRK",
+    "destination": "ROM",
+    "price": 79.0,
+    "airline": "FR",
+    "departure_at": "2027-02-01T19:30:00+01:00",
+    "return_at": null,
+    "transfers": 0,
+    "return_transfers": 0,
+    "origin_airport": "KRK",
+    "destination_airport": "CIA"
    }
   ],
   "KRK-MIL|OW|any|all": [
@@ -604,6 +877,19 @@
    },
    {
     "checked_at": "2026-12-29T23:42:58+00:00",
+    "origin": "KRK",
+    "destination": "MIL",
+    "price": 67.0,
+    "airline": "FR",
+    "departure_at": "2027-02-03T07:55:00+01:00",
+    "return_at": null,
+    "transfers": 0,
+    "return_transfers": 0,
+    "origin_airport": "KRK",
+    "destination_airport": "MXP"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
     "origin": "KRK",
     "destination": "MIL",
     "price": 67.0,
@@ -642,6 +928,19 @@
     "return_transfers": 0,
     "origin_airport": "KRK",
     "destination_airport": "LGW"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
+    "origin": "KRK",
+    "destination": "LON",
+    "price": 92.0,
+    "airline": "W6",
+    "departure_at": "2027-01-25T06:00:00+01:00",
+    "return_at": null,
+    "transfers": 0,
+    "return_transfers": 0,
+    "origin_airport": "KRK",
+    "destination_airport": "LGW"
    }
   ],
   "KRK-PAR|OW|any|all": [
@@ -660,6 +959,19 @@
    },
    {
     "checked_at": "2026-12-29T23:42:58+00:00",
+    "origin": "KRK",
+    "destination": "PAR",
+    "price": 72.0,
+    "airline": "FR",
+    "departure_at": "2027-02-10T06:55:00+01:00",
+    "return_at": null,
+    "transfers": 0,
+    "return_transfers": 0,
+    "origin_airport": "KRK",
+    "destination_airport": "BVA"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
     "origin": "KRK",
     "destination": "PAR",
     "price": 72.0,
@@ -698,6 +1010,19 @@
     "return_transfers": 0,
     "origin_airport": "KRK",
     "destination_airport": "MAD"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
+    "origin": "KRK",
+    "destination": "MAD",
+    "price": 99.0,
+    "airline": "FR",
+    "departure_at": "2027-02-25T07:10:00+01:00",
+    "return_at": null,
+    "transfers": 0,
+    "return_transfers": 0,
+    "origin_airport": "KRK",
+    "destination_airport": "MAD"
    }
   ],
   "KRK-LIS|OW|any|all": [
@@ -716,6 +1041,19 @@
    },
    {
     "checked_at": "2026-12-29T23:42:58+00:00",
+    "origin": "KRK",
+    "destination": "LIS",
+    "price": 183.0,
+    "airline": "FR",
+    "departure_at": "2027-02-02T06:30:00+01:00",
+    "return_at": null,
+    "transfers": 1,
+    "return_transfers": 0,
+    "origin_airport": "KRK",
+    "destination_airport": "LIS"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
     "origin": "KRK",
     "destination": "LIS",
     "price": 183.0,
@@ -754,6 +1092,19 @@
     "return_transfers": 0,
     "origin_airport": "KRK",
     "destination_airport": "ATH"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
+    "origin": "KRK",
+    "destination": "ATH",
+    "price": 237.0,
+    "airline": "FR",
+    "departure_at": "2027-01-30T14:15:00+01:00",
+    "return_at": null,
+    "transfers": 1,
+    "return_transfers": 0,
+    "origin_airport": "KRK",
+    "destination_airport": "ATH"
    }
   ],
   "KRK-PRG|OW|any|all": [
@@ -772,6 +1123,19 @@
    },
    {
     "checked_at": "2026-12-29T23:42:58+00:00",
+    "origin": "KRK",
+    "destination": "PRG",
+    "price": 119.0,
+    "airline": "FR",
+    "departure_at": "2027-04-03T17:40:00+02:00",
+    "return_at": null,
+    "transfers": 0,
+    "return_transfers": 0,
+    "origin_airport": "KRK",
+    "destination_airport": "PRG"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
     "origin": "KRK",
     "destination": "PRG",
     "price": 119.0,
@@ -810,6 +1174,19 @@
     "return_transfers": 0,
     "origin_airport": "KRK",
     "destination_airport": "VIE"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
+    "origin": "KRK",
+    "destination": "VIE",
+    "price": 60.0,
+    "airline": "FR",
+    "departure_at": "2027-02-26T07:05:00+01:00",
+    "return_at": null,
+    "transfers": 0,
+    "return_transfers": 0,
+    "origin_airport": "KRK",
+    "destination_airport": "VIE"
    }
   ],
   "KRK-ALC|OW|any|all": [
@@ -838,6 +1215,19 @@
     "return_transfers": 0,
     "origin_airport": "KRK",
     "destination_airport": "ALC"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
+    "origin": "KRK",
+    "destination": "ALC",
+    "price": 125.0,
+    "airline": "FR",
+    "departure_at": "2027-03-01T06:15:00+01:00",
+    "return_at": null,
+    "transfers": 0,
+    "return_transfers": 0,
+    "origin_airport": "KRK",
+    "destination_airport": "ALC"
    }
   ],
   "KRK-AGP|OW|any|all": [
@@ -856,6 +1246,19 @@
    },
    {
     "checked_at": "2026-12-29T23:42:58+00:00",
+    "origin": "KRK",
+    "destination": "AGP",
+    "price": 98.0,
+    "airline": "FR",
+    "departure_at": "2027-01-08T21:00:00+01:00",
+    "return_at": null,
+    "transfers": 0,
+    "return_transfers": 0,
+    "origin_airport": "KRK",
+    "destination_airport": "AGP"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
     "origin": "KRK",
     "destination": "AGP",
     "price": 98.0,
@@ -894,6 +1297,19 @@
     "return_transfers": 0,
     "origin_airport": "KRK",
     "destination_airport": "NAP"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
+    "origin": "KRK",
+    "destination": "NAP",
+    "price": 146.0,
+    "airline": "FR",
+    "departure_at": "2027-01-29T12:55:00+01:00",
+    "return_at": null,
+    "transfers": 0,
+    "return_transfers": 0,
+    "origin_airport": "KRK",
+    "destination_airport": "NAP"
    }
   ],
   "KRK-DUB|OW|any|all": [
@@ -922,6 +1338,19 @@
     "return_transfers": 0,
     "origin_airport": "KRK",
     "destination_airport": "DUB"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
+    "origin": "KRK",
+    "destination": "DUB",
+    "price": 188.0,
+    "airline": "FR",
+    "departure_at": "2027-02-10T07:30:00+01:00",
+    "return_at": null,
+    "transfers": 0,
+    "return_transfers": 0,
+    "origin_airport": "KRK",
+    "destination_airport": "DUB"
    }
   ],
   "KRK-BUD|OW|any|all": [
@@ -940,6 +1369,19 @@
    },
    {
     "checked_at": "2026-12-29T23:42:58+00:00",
+    "origin": "KRK",
+    "destination": "BUD",
+    "price": 65.0,
+    "airline": "FR",
+    "departure_at": "2027-01-18T13:45:00+01:00",
+    "return_at": null,
+    "transfers": 0,
+    "return_transfers": 0,
+    "origin_airport": "KRK",
+    "destination_airport": "BUD"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
     "origin": "KRK",
     "destination": "BUD",
     "price": 65.0,
@@ -978,6 +1420,19 @@
     "return_transfers": 0,
     "origin_airport": "KRK",
     "destination_airport": "FNC"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
+    "origin": "KRK",
+    "destination": "FNC",
+    "price": 240.0,
+    "airline": "FR",
+    "departure_at": "2027-01-09T13:20:00+01:00",
+    "return_at": null,
+    "transfers": 1,
+    "return_transfers": 0,
+    "origin_airport": "KRK",
+    "destination_airport": "FNC"
    }
   ],
   "KRK-KEF|OW|any|all": [
@@ -996,6 +1451,19 @@
    },
    {
     "checked_at": "2026-12-29T23:42:58+00:00",
+    "origin": "KRK",
+    "destination": "REK",
+    "price": 377.0,
+    "airline": "RR",
+    "departure_at": "2027-01-09T06:10:00+01:00",
+    "return_at": null,
+    "transfers": 1,
+    "return_transfers": 0,
+    "origin_airport": "KRK",
+    "destination_airport": "KEF"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
     "origin": "KRK",
     "destination": "REK",
     "price": 377.0,
@@ -1034,6 +1502,19 @@
     "return_transfers": 0,
     "origin_airport": "KRK",
     "destination_airport": "FAO"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
+    "origin": "KRK",
+    "destination": "FAO",
+    "price": 102.0,
+    "airline": "FR",
+    "departure_at": "2027-01-11T19:50:00+01:00",
+    "return_at": null,
+    "transfers": 0,
+    "return_transfers": 0,
+    "origin_airport": "KRK",
+    "destination_airport": "FAO"
    }
   ],
   "KRK-OPO|OW|any|all": [
@@ -1052,6 +1533,19 @@
    },
    {
     "checked_at": "2026-12-29T23:42:58+00:00",
+    "origin": "KRK",
+    "destination": "OPO",
+    "price": 167.0,
+    "airline": "FR",
+    "departure_at": "2027-03-09T13:05:00+01:00",
+    "return_at": null,
+    "transfers": 0,
+    "return_transfers": 0,
+    "origin_airport": "KRK",
+    "destination_airport": "OPO"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
     "origin": "KRK",
     "destination": "OPO",
     "price": 167.0,
@@ -1090,6 +1584,19 @@
     "return_transfers": 0,
     "origin_airport": "KRK",
     "destination_airport": "PMI"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
+    "origin": "KRK",
+    "destination": "PMI",
+    "price": 213.0,
+    "airline": "W6",
+    "departure_at": "2027-04-12T16:00:00+02:00",
+    "return_at": null,
+    "transfers": 1,
+    "return_transfers": 0,
+    "origin_airport": "KRK",
+    "destination_airport": "PMI"
    }
   ],
   "KTW-BCN|OW|any|all": [
@@ -1118,6 +1625,19 @@
     "return_transfers": 0,
     "origin_airport": "KTW",
     "destination_airport": "BCN"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
+    "origin": "KTW",
+    "destination": "BCN",
+    "price": 213.0,
+    "airline": "W6",
+    "departure_at": "2027-03-05T06:05:00+01:00",
+    "return_at": null,
+    "transfers": 1,
+    "return_transfers": 0,
+    "origin_airport": "KTW",
+    "destination_airport": "BCN"
    }
   ],
   "KTW-ROM|OW|any|all": [
@@ -1136,6 +1656,19 @@
    },
    {
     "checked_at": "2026-12-29T23:42:58+00:00",
+    "origin": "KTW",
+    "destination": "ROM",
+    "price": 110.0,
+    "airline": "W6",
+    "departure_at": "2027-03-14T12:35:00+01:00",
+    "return_at": null,
+    "transfers": 0,
+    "return_transfers": 0,
+    "origin_airport": "KTW",
+    "destination_airport": "FCO"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
     "origin": "KTW",
     "destination": "ROM",
     "price": 110.0,
@@ -1174,6 +1707,19 @@
     "return_transfers": 0,
     "origin_airport": "KTW",
     "destination_airport": "BGY"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
+    "origin": "KTW",
+    "destination": "MIL",
+    "price": 59.0,
+    "airline": "FR",
+    "departure_at": "2027-02-08T14:05:00+01:00",
+    "return_at": null,
+    "transfers": 0,
+    "return_transfers": 0,
+    "origin_airport": "KTW",
+    "destination_airport": "BGY"
    }
   ],
   "KTW-LON|OW|any|all": [
@@ -1192,6 +1738,19 @@
    },
    {
     "checked_at": "2026-12-29T23:42:58+00:00",
+    "origin": "KTW",
+    "destination": "LON",
+    "price": 59.0,
+    "airline": "FR",
+    "departure_at": "2027-01-30T22:05:00+01:00",
+    "return_at": null,
+    "transfers": 0,
+    "return_transfers": 0,
+    "origin_airport": "KTW",
+    "destination_airport": "STN"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
     "origin": "KTW",
     "destination": "LON",
     "price": 59.0,
@@ -1230,6 +1789,19 @@
     "return_transfers": 0,
     "origin_airport": "KTW",
     "destination_airport": "BVA"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
+    "origin": "KTW",
+    "destination": "PAR",
+    "price": 248.0,
+    "airline": "W6",
+    "departure_at": "2027-03-11T06:05:00+01:00",
+    "return_at": null,
+    "transfers": 1,
+    "return_transfers": 0,
+    "origin_airport": "KTW",
+    "destination_airport": "CDG"
    }
   ],
   "KTW-MAD|OW|any|all": [
@@ -1248,6 +1820,19 @@
    },
    {
     "checked_at": "2026-12-29T23:42:58+00:00",
+    "origin": "KTW",
+    "destination": "MAD",
+    "price": 138.0,
+    "airline": "W6",
+    "departure_at": "2027-04-04T16:55:00+02:00",
+    "return_at": null,
+    "transfers": 0,
+    "return_transfers": 0,
+    "origin_airport": "KTW",
+    "destination_airport": "MAD"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
     "origin": "KTW",
     "destination": "MAD",
     "price": 138.0,
@@ -1286,6 +1871,19 @@
     "return_transfers": 0,
     "origin_airport": "KTW",
     "destination_airport": "LIS"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
+    "origin": "KTW",
+    "destination": "LIS",
+    "price": 186.0,
+    "airline": "FR",
+    "departure_at": "2027-02-01T14:05:00+01:00",
+    "return_at": null,
+    "transfers": 1,
+    "return_transfers": 0,
+    "origin_airport": "KTW",
+    "destination_airport": "LIS"
    }
   ],
   "KTW-ATH|OW|any|all": [
@@ -1304,6 +1902,19 @@
    },
    {
     "checked_at": "2026-12-29T23:42:58+00:00",
+    "origin": "KTW",
+    "destination": "ATH",
+    "price": 267.0,
+    "airline": "W6",
+    "departure_at": "2027-02-07T12:35:00+01:00",
+    "return_at": null,
+    "transfers": 1,
+    "return_transfers": 0,
+    "origin_airport": "KTW",
+    "destination_airport": "ATH"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
     "origin": "KTW",
     "destination": "ATH",
     "price": 267.0,
@@ -1342,6 +1953,19 @@
     "return_transfers": 0,
     "origin_airport": "KTW",
     "destination_airport": "PRG"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
+    "origin": "KTW",
+    "destination": "PRG",
+    "price": 309.0,
+    "airline": "W6",
+    "departure_at": "2027-01-14T06:00:00+01:00",
+    "return_at": null,
+    "transfers": 1,
+    "return_transfers": 0,
+    "origin_airport": "KTW",
+    "destination_airport": "PRG"
    }
   ],
   "KTW-VIE|OW|any|all": [
@@ -1360,6 +1984,19 @@
    },
    {
     "checked_at": "2026-12-29T23:42:58+00:00",
+    "origin": "KTW",
+    "destination": "VIE",
+    "price": 270.0,
+    "airline": "FR",
+    "departure_at": "2027-01-15T13:10:00+01:00",
+    "return_at": null,
+    "transfers": 1,
+    "return_transfers": 0,
+    "origin_airport": "KTW",
+    "destination_airport": "VIE"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
     "origin": "KTW",
     "destination": "VIE",
     "price": 270.0,
@@ -1398,6 +2035,19 @@
     "return_transfers": 0,
     "origin_airport": "KTW",
     "destination_airport": "ALC"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
+    "origin": "KTW",
+    "destination": "ALC",
+    "price": 129.0,
+    "airline": "W6",
+    "departure_at": "2027-01-29T16:45:00+01:00",
+    "return_at": null,
+    "transfers": 0,
+    "return_transfers": 0,
+    "origin_airport": "KTW",
+    "destination_airport": "ALC"
    }
   ],
   "KTW-AGP|OW|any|all": [
@@ -1416,6 +2066,19 @@
    },
    {
     "checked_at": "2026-12-29T23:42:58+00:00",
+    "origin": "KTW",
+    "destination": "AGP",
+    "price": 107.0,
+    "airline": "W6",
+    "departure_at": "2027-03-02T16:00:00+01:00",
+    "return_at": null,
+    "transfers": 0,
+    "return_transfers": 0,
+    "origin_airport": "KTW",
+    "destination_airport": "AGP"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
     "origin": "KTW",
     "destination": "AGP",
     "price": 107.0,
@@ -1454,6 +2117,19 @@
     "return_transfers": 0,
     "origin_airport": "KTW",
     "destination_airport": "NAP"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
+    "origin": "KTW",
+    "destination": "NAP",
+    "price": 78.0,
+    "airline": "FR",
+    "departure_at": "2027-01-10T06:45:00+01:00",
+    "return_at": null,
+    "transfers": 0,
+    "return_transfers": 0,
+    "origin_airport": "KTW",
+    "destination_airport": "NAP"
    }
   ],
   "KTW-DUB|OW|any|all": [
@@ -1472,6 +2148,19 @@
    },
    {
     "checked_at": "2026-12-29T23:42:58+00:00",
+    "origin": "KTW",
+    "destination": "DUB",
+    "price": 234.0,
+    "airline": "FR",
+    "departure_at": "2027-03-21T17:30:00+01:00",
+    "return_at": null,
+    "transfers": 1,
+    "return_transfers": 0,
+    "origin_airport": "KTW",
+    "destination_airport": "DUB"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
     "origin": "KTW",
     "destination": "DUB",
     "price": 234.0,
@@ -1510,6 +2199,19 @@
     "return_transfers": 0,
     "origin_airport": "KTW",
     "destination_airport": "BUD"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
+    "origin": "KTW",
+    "destination": "BUD",
+    "price": 232.0,
+    "airline": "W6",
+    "departure_at": "2027-01-07T19:10:00+01:00",
+    "return_at": null,
+    "transfers": 1,
+    "return_transfers": 0,
+    "origin_airport": "KTW",
+    "destination_airport": "BUD"
    }
   ],
   "KTW-FNC|OW|any|all": [
@@ -1528,6 +2230,19 @@
    },
    {
     "checked_at": "2026-12-29T23:42:58+00:00",
+    "origin": "KTW",
+    "destination": "FNC",
+    "price": 265.0,
+    "airline": "FR",
+    "departure_at": "2027-01-09T14:10:00+01:00",
+    "return_at": null,
+    "transfers": 2,
+    "return_transfers": 0,
+    "origin_airport": "KTW",
+    "destination_airport": "FNC"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
     "origin": "KTW",
     "destination": "FNC",
     "price": 265.0,
@@ -1566,6 +2281,19 @@
     "return_transfers": 0,
     "origin_airport": "KTW",
     "destination_airport": "KEF"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
+    "origin": "KTW",
+    "destination": "REK",
+    "price": 181.0,
+    "airline": "W6",
+    "departure_at": "2027-02-02T16:00:00+01:00",
+    "return_at": null,
+    "transfers": 0,
+    "return_transfers": 0,
+    "origin_airport": "KTW",
+    "destination_airport": "KEF"
    }
   ],
   "KTW-FAO|OW|any|all": [
@@ -1584,6 +2312,19 @@
    },
    {
     "checked_at": "2026-12-29T23:42:58+00:00",
+    "origin": "KTW",
+    "destination": "FAO",
+    "price": 479.0,
+    "airline": "W6",
+    "departure_at": "2027-05-21T19:50:00+02:00",
+    "return_at": null,
+    "transfers": 1,
+    "return_transfers": 0,
+    "origin_airport": "KTW",
+    "destination_airport": "FAO"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
     "origin": "KTW",
     "destination": "FAO",
     "price": 479.0,
@@ -1622,6 +2363,19 @@
     "return_transfers": 0,
     "origin_airport": "KTW",
     "destination_airport": "PMI"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
+    "origin": "KTW",
+    "destination": "PMI",
+    "price": 335.0,
+    "airline": "FR",
+    "departure_at": "2027-01-15T18:20:00+01:00",
+    "return_at": null,
+    "transfers": 2,
+    "return_transfers": 0,
+    "origin_airport": "KTW",
+    "destination_airport": "PMI"
    }
   ],
   "GDN-BCN|OW|any|all": [
@@ -1640,6 +2394,19 @@
    },
    {
     "checked_at": "2026-12-29T23:42:58+00:00",
+    "origin": "GDN",
+    "destination": "BCN",
+    "price": 95.0,
+    "airline": "W6",
+    "departure_at": "2027-02-07T16:30:00+01:00",
+    "return_at": null,
+    "transfers": 0,
+    "return_transfers": 0,
+    "origin_airport": "GDN",
+    "destination_airport": "BCN"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
     "origin": "GDN",
     "destination": "BCN",
     "price": 95.0,
@@ -1678,6 +2445,19 @@
     "return_transfers": 0,
     "origin_airport": "GDN",
     "destination_airport": "FCO"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
+    "origin": "GDN",
+    "destination": "ROM",
+    "price": 88.0,
+    "airline": "W6",
+    "departure_at": "2027-01-24T18:55:00+01:00",
+    "return_at": null,
+    "transfers": 0,
+    "return_transfers": 0,
+    "origin_airport": "GDN",
+    "destination_airport": "FCO"
    }
   ],
   "GDN-MIL|OW|any|all": [
@@ -1696,6 +2476,19 @@
    },
    {
     "checked_at": "2026-12-29T23:42:58+00:00",
+    "origin": "GDN",
+    "destination": "MIL",
+    "price": 52.0,
+    "airline": "W6",
+    "departure_at": "2027-01-23T17:55:00+01:00",
+    "return_at": null,
+    "transfers": 0,
+    "return_transfers": 0,
+    "origin_airport": "GDN",
+    "destination_airport": "MXP"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
     "origin": "GDN",
     "destination": "MIL",
     "price": 52.0,
@@ -1734,6 +2527,19 @@
     "return_transfers": 0,
     "origin_airport": "GDN",
     "destination_airport": "LTN"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
+    "origin": "GDN",
+    "destination": "LON",
+    "price": 71.0,
+    "airline": "W6",
+    "departure_at": "2027-02-05T19:35:00+01:00",
+    "return_at": null,
+    "transfers": 0,
+    "return_transfers": 0,
+    "origin_airport": "GDN",
+    "destination_airport": "LTN"
    }
   ],
   "GDN-PAR|OW|any|all": [
@@ -1752,6 +2558,19 @@
    },
    {
     "checked_at": "2026-12-29T23:42:58+00:00",
+    "origin": "GDN",
+    "destination": "PAR",
+    "price": 142.0,
+    "airline": "FR",
+    "departure_at": "2027-02-26T14:15:00+01:00",
+    "return_at": null,
+    "transfers": 1,
+    "return_transfers": 0,
+    "origin_airport": "GDN",
+    "destination_airport": "CDG"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
     "origin": "GDN",
     "destination": "PAR",
     "price": 142.0,
@@ -1790,6 +2609,19 @@
     "return_transfers": 0,
     "origin_airport": "GDN",
     "destination_airport": "MAD"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
+    "origin": "GDN",
+    "destination": "MAD",
+    "price": 104.0,
+    "airline": "W6",
+    "departure_at": "2027-01-19T06:00:00+01:00",
+    "return_at": null,
+    "transfers": 0,
+    "return_transfers": 0,
+    "origin_airport": "GDN",
+    "destination_airport": "MAD"
    }
   ],
   "GDN-LIS|OW|any|all": [
@@ -1808,6 +2640,19 @@
    },
    {
     "checked_at": "2026-12-29T23:42:58+00:00",
+    "origin": "GDN",
+    "destination": "LIS",
+    "price": 202.0,
+    "airline": "FR",
+    "departure_at": "2027-01-08T06:05:00+01:00",
+    "return_at": null,
+    "transfers": 1,
+    "return_transfers": 0,
+    "origin_airport": "GDN",
+    "destination_airport": "LIS"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
     "origin": "GDN",
     "destination": "LIS",
     "price": 202.0,
@@ -1846,6 +2691,19 @@
     "return_transfers": 0,
     "origin_airport": "GDN",
     "destination_airport": "ATH"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
+    "origin": "GDN",
+    "destination": "ATH",
+    "price": 151.0,
+    "airline": "W6",
+    "departure_at": "2027-01-08T19:05:00+01:00",
+    "return_at": null,
+    "transfers": 0,
+    "return_transfers": 0,
+    "origin_airport": "GDN",
+    "destination_airport": "ATH"
    }
   ],
   "GDN-PRG|OW|any|all": [
@@ -1864,6 +2722,19 @@
    },
    {
     "checked_at": "2026-12-29T23:42:58+00:00",
+    "origin": "GDN",
+    "destination": "PRG",
+    "price": 69.0,
+    "airline": "FR",
+    "departure_at": "2027-01-11T22:30:00+01:00",
+    "return_at": null,
+    "transfers": 0,
+    "return_transfers": 0,
+    "origin_airport": "GDN",
+    "destination_airport": "PRG"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
     "origin": "GDN",
     "destination": "PRG",
     "price": 69.0,
@@ -1902,6 +2773,19 @@
     "return_transfers": 0,
     "origin_airport": "GDN",
     "destination_airport": "VIE"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
+    "origin": "GDN",
+    "destination": "VIE",
+    "price": 136.0,
+    "airline": "W6",
+    "departure_at": "2027-01-23T17:55:00+01:00",
+    "return_at": null,
+    "transfers": 1,
+    "return_transfers": 0,
+    "origin_airport": "GDN",
+    "destination_airport": "VIE"
    }
   ],
   "GDN-ALC|OW|any|all": [
@@ -1920,6 +2804,19 @@
    },
    {
     "checked_at": "2026-12-29T23:42:58+00:00",
+    "origin": "GDN",
+    "destination": "ALC",
+    "price": 102.0,
+    "airline": "FR",
+    "departure_at": "2027-01-10T05:45:00+01:00",
+    "return_at": null,
+    "transfers": 0,
+    "return_transfers": 0,
+    "origin_airport": "GDN",
+    "destination_airport": "ALC"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
     "origin": "GDN",
     "destination": "ALC",
     "price": 102.0,
@@ -1958,6 +2855,19 @@
     "return_transfers": 0,
     "origin_airport": "GDN",
     "destination_airport": "AGP"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
+    "origin": "GDN",
+    "destination": "AGP",
+    "price": 100.0,
+    "airline": "W6",
+    "departure_at": "2027-03-12T16:00:00+01:00",
+    "return_at": null,
+    "transfers": 0,
+    "return_transfers": 0,
+    "origin_airport": "GDN",
+    "destination_airport": "AGP"
    }
   ],
   "GDN-NAP|OW|any|all": [
@@ -1976,6 +2886,19 @@
    },
    {
     "checked_at": "2026-12-29T23:42:58+00:00",
+    "origin": "GDN",
+    "destination": "NAP",
+    "price": 91.0,
+    "airline": "FR",
+    "departure_at": "2027-03-01T13:30:00+01:00",
+    "return_at": null,
+    "transfers": 0,
+    "return_transfers": 0,
+    "origin_airport": "GDN",
+    "destination_airport": "NAP"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
     "origin": "GDN",
     "destination": "NAP",
     "price": 91.0,
@@ -2014,6 +2937,19 @@
     "return_transfers": 0,
     "origin_airport": "GDN",
     "destination_airport": "DUB"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
+    "origin": "GDN",
+    "destination": "DUB",
+    "price": 118.0,
+    "airline": "W6",
+    "departure_at": "2027-01-29T20:05:00+01:00",
+    "return_at": null,
+    "transfers": 1,
+    "return_transfers": 0,
+    "origin_airport": "GDN",
+    "destination_airport": "DUB"
    }
   ],
   "GDN-BUD|OW|any|all": [
@@ -2032,6 +2968,19 @@
    },
    {
     "checked_at": "2026-12-29T23:42:58+00:00",
+    "origin": "GDN",
+    "destination": "BUD",
+    "price": 67.0,
+    "airline": "FR",
+    "departure_at": "2027-01-24T11:55:00+01:00",
+    "return_at": null,
+    "transfers": 0,
+    "return_transfers": 0,
+    "origin_airport": "GDN",
+    "destination_airport": "BUD"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
     "origin": "GDN",
     "destination": "BUD",
     "price": 67.0,
@@ -2070,6 +3019,19 @@
     "return_transfers": 0,
     "origin_airport": "GDN",
     "destination_airport": "FNC"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
+    "origin": "GDN",
+    "destination": "FNC",
+    "price": 264.0,
+    "airline": "W6",
+    "departure_at": "2027-01-11T12:45:00+01:00",
+    "return_at": null,
+    "transfers": 0,
+    "return_transfers": 0,
+    "origin_airport": "GDN",
+    "destination_airport": "FNC"
    }
   ],
   "GDN-KEF|OW|any|all": [
@@ -2088,6 +3050,19 @@
    },
    {
     "checked_at": "2026-12-29T23:42:58+00:00",
+    "origin": "GDN",
+    "destination": "REK",
+    "price": 153.0,
+    "airline": "W6",
+    "departure_at": "2027-01-20T17:00:00+01:00",
+    "return_at": null,
+    "transfers": 0,
+    "return_transfers": 0,
+    "origin_airport": "GDN",
+    "destination_airport": "KEF"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
     "origin": "GDN",
     "destination": "REK",
     "price": 153.0,
@@ -2126,6 +3101,19 @@
     "return_transfers": 0,
     "origin_airport": "GDN",
     "destination_airport": "OPO"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
+    "origin": "GDN",
+    "destination": "OPO",
+    "price": 102.0,
+    "airline": "FR",
+    "departure_at": "2027-01-10T07:00:00+01:00",
+    "return_at": null,
+    "transfers": 0,
+    "return_transfers": 0,
+    "origin_airport": "GDN",
+    "destination_airport": "OPO"
    }
   ],
   "GDN-PMI|OW|any|all": [
@@ -2144,6 +3132,19 @@
    },
    {
     "checked_at": "2026-12-29T23:42:58+00:00",
+    "origin": "GDN",
+    "destination": "PMI",
+    "price": 212.0,
+    "airline": "W6",
+    "departure_at": "2027-02-10T06:15:00+01:00",
+    "return_at": null,
+    "transfers": 1,
+    "return_transfers": 0,
+    "origin_airport": "GDN",
+    "destination_airport": "PMI"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
     "origin": "GDN",
     "destination": "PMI",
     "price": 212.0,
@@ -2182,6 +3183,19 @@
     "return_transfers": 0,
     "origin_airport": "WRO",
     "destination_airport": "BCN"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
+    "origin": "WRO",
+    "destination": "BCN",
+    "price": 101.0,
+    "airline": "W6",
+    "departure_at": "2027-01-31T06:15:00+01:00",
+    "return_at": null,
+    "transfers": 0,
+    "return_transfers": 0,
+    "origin_airport": "WRO",
+    "destination_airport": "BCN"
    }
   ],
   "WRO-ROM|OW|any|all": [
@@ -2200,6 +3214,19 @@
    },
    {
     "checked_at": "2026-12-29T23:42:58+00:00",
+    "origin": "WRO",
+    "destination": "ROM",
+    "price": 78.0,
+    "airline": "FR",
+    "departure_at": "2027-02-01T14:15:00+01:00",
+    "return_at": null,
+    "transfers": 0,
+    "return_transfers": 0,
+    "origin_airport": "WRO",
+    "destination_airport": "CIA"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
     "origin": "WRO",
     "destination": "ROM",
     "price": 78.0,
@@ -2238,6 +3265,19 @@
     "return_transfers": 0,
     "origin_airport": "WRO",
     "destination_airport": "BGY"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
+    "origin": "WRO",
+    "destination": "MIL",
+    "price": 81.0,
+    "airline": "FR",
+    "departure_at": "2027-02-05T20:30:00+01:00",
+    "return_at": null,
+    "transfers": 0,
+    "return_transfers": 0,
+    "origin_airport": "WRO",
+    "destination_airport": "BGY"
    }
   ],
   "WRO-LON|OW|any|all": [
@@ -2256,6 +3296,19 @@
    },
    {
     "checked_at": "2026-12-29T23:42:58+00:00",
+    "origin": "WRO",
+    "destination": "LON",
+    "price": 86.0,
+    "airline": "FR",
+    "departure_at": "2027-01-31T22:40:00+01:00",
+    "return_at": null,
+    "transfers": 0,
+    "return_transfers": 0,
+    "origin_airport": "WRO",
+    "destination_airport": "STN"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
     "origin": "WRO",
     "destination": "LON",
     "price": 86.0,
@@ -2294,6 +3347,19 @@
     "return_transfers": 0,
     "origin_airport": "WRO",
     "destination_airport": "BVA"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
+    "origin": "WRO",
+    "destination": "PAR",
+    "price": 75.0,
+    "airline": "FR",
+    "departure_at": "2027-02-01T08:10:00+01:00",
+    "return_at": null,
+    "transfers": 0,
+    "return_transfers": 0,
+    "origin_airport": "WRO",
+    "destination_airport": "BVA"
    }
   ],
   "WRO-MAD|OW|any|all": [
@@ -2312,6 +3378,19 @@
    },
    {
     "checked_at": "2026-12-29T23:42:58+00:00",
+    "origin": "WRO",
+    "destination": "MAD",
+    "price": 138.0,
+    "airline": "W6",
+    "departure_at": "2027-01-23T07:15:00+01:00",
+    "return_at": null,
+    "transfers": 1,
+    "return_transfers": 0,
+    "origin_airport": "WRO",
+    "destination_airport": "MAD"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
     "origin": "WRO",
     "destination": "MAD",
     "price": 138.0,
@@ -2350,6 +3429,19 @@
     "return_transfers": 0,
     "origin_airport": "WRO",
     "destination_airport": "LIS"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
+    "origin": "WRO",
+    "destination": "LIS",
+    "price": 204.0,
+    "airline": "FR",
+    "departure_at": "2027-01-23T06:45:00+01:00",
+    "return_at": null,
+    "transfers": 1,
+    "return_transfers": 0,
+    "origin_airport": "WRO",
+    "destination_airport": "LIS"
    }
   ],
   "WRO-ATH|OW|any|all": [
@@ -2368,6 +3460,19 @@
    },
    {
     "checked_at": "2026-12-29T23:42:58+00:00",
+    "origin": "WRO",
+    "destination": "ATH",
+    "price": 160.0,
+    "airline": "FR",
+    "departure_at": "2027-10-20T07:00:00+02:00",
+    "return_at": null,
+    "transfers": 0,
+    "return_transfers": 0,
+    "origin_airport": "WRO",
+    "destination_airport": "ATH"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
     "origin": "WRO",
     "destination": "ATH",
     "price": 160.0,
@@ -2406,6 +3511,19 @@
     "return_transfers": 0,
     "origin_airport": "WRO",
     "destination_airport": "PRG"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
+    "origin": "WRO",
+    "destination": "PRG",
+    "price": 238.0,
+    "airline": "FR",
+    "departure_at": "2027-02-08T07:30:00+01:00",
+    "return_at": null,
+    "transfers": 1,
+    "return_transfers": 0,
+    "origin_airport": "WRO",
+    "destination_airport": "PRG"
    }
   ],
   "WRO-VIE|OW|any|all": [
@@ -2424,6 +3542,19 @@
    },
    {
     "checked_at": "2026-12-29T23:42:58+00:00",
+    "origin": "WRO",
+    "destination": "VIE",
+    "price": 215.0,
+    "airline": "FR",
+    "departure_at": "2027-01-15T07:35:00+01:00",
+    "return_at": null,
+    "transfers": 1,
+    "return_transfers": 0,
+    "origin_airport": "WRO",
+    "destination_airport": "VIE"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
     "origin": "WRO",
     "destination": "VIE",
     "price": 215.0,
@@ -2462,6 +3593,19 @@
     "return_transfers": 0,
     "origin_airport": "WRO",
     "destination_airport": "ALC"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
+    "origin": "WRO",
+    "destination": "ALC",
+    "price": 97.0,
+    "airline": "FR",
+    "departure_at": "2027-01-10T05:50:00+01:00",
+    "return_at": null,
+    "transfers": 0,
+    "return_transfers": 0,
+    "origin_airport": "WRO",
+    "destination_airport": "ALC"
    }
   ],
   "WRO-AGP|OW|any|all": [
@@ -2480,6 +3624,19 @@
    },
    {
     "checked_at": "2026-12-29T23:42:58+00:00",
+    "origin": "WRO",
+    "destination": "AGP",
+    "price": 236.0,
+    "airline": "FR",
+    "departure_at": "2027-02-08T15:50:00+01:00",
+    "return_at": null,
+    "transfers": 0,
+    "return_transfers": 0,
+    "origin_airport": "WRO",
+    "destination_airport": "AGP"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
     "origin": "WRO",
     "destination": "AGP",
     "price": 236.0,
@@ -2518,6 +3675,19 @@
     "return_transfers": 0,
     "origin_airport": "WRO",
     "destination_airport": "NAP"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
+    "origin": "WRO",
+    "destination": "NAP",
+    "price": 85.0,
+    "airline": "FR",
+    "departure_at": "2027-01-11T14:05:00+01:00",
+    "return_at": null,
+    "transfers": 0,
+    "return_transfers": 0,
+    "origin_airport": "WRO",
+    "destination_airport": "NAP"
    }
   ],
   "WRO-DUB|OW|any|all": [
@@ -2546,6 +3716,19 @@
     "return_transfers": 0,
     "origin_airport": "WRO",
     "destination_airport": "DUB"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
+    "origin": "WRO",
+    "destination": "DUB",
+    "price": 281.0,
+    "airline": "FR",
+    "departure_at": "2027-01-15T09:25:00+01:00",
+    "return_at": null,
+    "transfers": 1,
+    "return_transfers": 0,
+    "origin_airport": "WRO",
+    "destination_airport": "DUB"
    }
   ],
   "WRO-BUD|OW|any|all": [
@@ -2564,6 +3747,19 @@
    },
    {
     "checked_at": "2026-12-29T23:42:58+00:00",
+    "origin": "WRO",
+    "destination": "BUD",
+    "price": 63.0,
+    "airline": "W6",
+    "departure_at": "2027-01-31T12:25:00+01:00",
+    "return_at": null,
+    "transfers": 0,
+    "return_transfers": 0,
+    "origin_airport": "WRO",
+    "destination_airport": "BUD"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
     "origin": "WRO",
     "destination": "BUD",
     "price": 63.0,
@@ -2602,6 +3798,19 @@
     "return_transfers": 0,
     "origin_airport": "WRO",
     "destination_airport": "FNC"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
+    "origin": "WRO",
+    "destination": "FNC",
+    "price": 301.0,
+    "airline": "W6",
+    "departure_at": "2027-02-01T19:45:00+01:00",
+    "return_at": null,
+    "transfers": 1,
+    "return_transfers": 0,
+    "origin_airport": "WRO",
+    "destination_airport": "FNC"
    }
   ],
   "WRO-KEF|OW|any|all": [
@@ -2620,6 +3829,19 @@
    },
    {
     "checked_at": "2026-12-29T23:42:58+00:00",
+    "origin": "WRO",
+    "destination": "REK",
+    "price": 196.0,
+    "airline": "W6",
+    "departure_at": "2027-02-02T05:00:00+01:00",
+    "return_at": null,
+    "transfers": 0,
+    "return_transfers": 0,
+    "origin_airport": "WRO",
+    "destination_airport": "KEF"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
     "origin": "WRO",
     "destination": "REK",
     "price": 196.0,
@@ -2658,6 +3880,19 @@
     "return_transfers": 0,
     "origin_airport": "WRO",
     "destination_airport": "FAO"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
+    "origin": "WRO",
+    "destination": "FAO",
+    "price": 436.0,
+    "airline": "KL",
+    "departure_at": "2027-06-29T06:00:00+02:00",
+    "return_at": null,
+    "transfers": 1,
+    "return_transfers": 0,
+    "origin_airport": "WRO",
+    "destination_airport": "FAO"
    }
   ],
   "WRO-OPO|OW|any|all": [
@@ -2676,6 +3911,19 @@
    },
    {
     "checked_at": "2026-12-29T23:42:58+00:00",
+    "origin": "WRO",
+    "destination": "OPO",
+    "price": 320.0,
+    "airline": "FR",
+    "departure_at": "2027-02-12T09:25:00+01:00",
+    "return_at": null,
+    "transfers": 1,
+    "return_transfers": 0,
+    "origin_airport": "WRO",
+    "destination_airport": "OPO"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
     "origin": "WRO",
     "destination": "OPO",
     "price": 320.0,
@@ -2714,6 +3962,19 @@
     "return_transfers": 0,
     "origin_airport": "WRO",
     "destination_airport": "PMI"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
+    "origin": "WRO",
+    "destination": "PMI",
+    "price": 240.0,
+    "airline": "FR",
+    "departure_at": "2027-04-17T06:05:00+02:00",
+    "return_at": null,
+    "transfers": 1,
+    "return_transfers": 0,
+    "origin_airport": "WRO",
+    "destination_airport": "PMI"
    }
   ],
   "POZ-BCN|OW|any|all": [
@@ -2732,6 +3993,19 @@
    },
    {
     "checked_at": "2026-12-29T23:42:58+00:00",
+    "origin": "POZ",
+    "destination": "BCN",
+    "price": 109.0,
+    "airline": "FR",
+    "departure_at": "2027-03-14T07:05:00+01:00",
+    "return_at": null,
+    "transfers": 0,
+    "return_transfers": 0,
+    "origin_airport": "POZ",
+    "destination_airport": "BCN"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
     "origin": "POZ",
     "destination": "BCN",
     "price": 109.0,
@@ -2770,6 +4044,19 @@
     "return_transfers": 0,
     "origin_airport": "POZ",
     "destination_airport": "CIA"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
+    "origin": "POZ",
+    "destination": "ROM",
+    "price": 86.0,
+    "airline": "FR",
+    "departure_at": "2027-01-31T12:20:00+01:00",
+    "return_at": null,
+    "transfers": 0,
+    "return_transfers": 0,
+    "origin_airport": "POZ",
+    "destination_airport": "CIA"
    }
   ],
   "POZ-MIL|OW|any|all": [
@@ -2788,6 +4075,19 @@
    },
    {
     "checked_at": "2026-12-29T23:42:58+00:00",
+    "origin": "POZ",
+    "destination": "MIL",
+    "price": 59.0,
+    "airline": "FR",
+    "departure_at": "2027-01-17T06:20:00+01:00",
+    "return_at": null,
+    "transfers": 0,
+    "return_transfers": 0,
+    "origin_airport": "POZ",
+    "destination_airport": "BGY"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
     "origin": "POZ",
     "destination": "MIL",
     "price": 59.0,
@@ -2826,6 +4126,19 @@
     "return_transfers": 0,
     "origin_airport": "POZ",
     "destination_airport": "STN"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
+    "origin": "POZ",
+    "destination": "LON",
+    "price": 63.0,
+    "airline": "FR",
+    "departure_at": "2027-02-06T20:45:00+01:00",
+    "return_at": null,
+    "transfers": 0,
+    "return_transfers": 0,
+    "origin_airport": "POZ",
+    "destination_airport": "STN"
    }
   ],
   "POZ-PAR|OW|any|all": [
@@ -2854,6 +4167,19 @@
     "return_transfers": 0,
     "origin_airport": "POZ",
     "destination_airport": "BVA"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
+    "origin": "POZ",
+    "destination": "PAR",
+    "price": 92.0,
+    "airline": "FR",
+    "departure_at": "2027-02-26T15:30:00+01:00",
+    "return_at": null,
+    "transfers": 0,
+    "return_transfers": 0,
+    "origin_airport": "POZ",
+    "destination_airport": "BVA"
    }
   ],
   "POZ-MAD|OW|any|all": [
@@ -2872,6 +4198,19 @@
    },
    {
     "checked_at": "2026-12-29T23:42:58+00:00",
+    "origin": "POZ",
+    "destination": "MAD",
+    "price": 202.0,
+    "airline": "FR",
+    "departure_at": "2027-01-10T06:20:00+01:00",
+    "return_at": null,
+    "transfers": 1,
+    "return_transfers": 0,
+    "origin_airport": "POZ",
+    "destination_airport": "MAD"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
     "origin": "POZ",
     "destination": "MAD",
     "price": 202.0,
@@ -2910,6 +4249,19 @@
     "return_transfers": 0,
     "origin_airport": "POZ",
     "destination_airport": "LIS"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
+    "origin": "POZ",
+    "destination": "LIS",
+    "price": 137.0,
+    "airline": "FR",
+    "departure_at": "2027-02-02T06:10:00+01:00",
+    "return_at": null,
+    "transfers": 0,
+    "return_transfers": 0,
+    "origin_airport": "POZ",
+    "destination_airport": "LIS"
    }
   ],
   "POZ-ATH|OW|any|all": [
@@ -2928,6 +4280,19 @@
    },
    {
     "checked_at": "2026-12-29T23:42:58+00:00",
+    "origin": "POZ",
+    "destination": "ATH",
+    "price": 306.0,
+    "airline": "FR",
+    "departure_at": "2027-01-02T06:05:00+01:00",
+    "return_at": null,
+    "transfers": 1,
+    "return_transfers": 0,
+    "origin_airport": "POZ",
+    "destination_airport": "ATH"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
     "origin": "POZ",
     "destination": "ATH",
     "price": 306.0,
@@ -2966,6 +4331,19 @@
     "return_transfers": 0,
     "origin_airport": "POZ",
     "destination_airport": "PRG"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
+    "origin": "POZ",
+    "destination": "PRG",
+    "price": 194.0,
+    "airline": "FR",
+    "departure_at": "2027-01-16T15:25:00+01:00",
+    "return_at": null,
+    "transfers": 1,
+    "return_transfers": 0,
+    "origin_airport": "POZ",
+    "destination_airport": "PRG"
    }
   ],
   "POZ-VIE|OW|any|all": [
@@ -2984,6 +4362,19 @@
    },
    {
     "checked_at": "2026-12-29T23:42:58+00:00",
+    "origin": "POZ",
+    "destination": "VIE",
+    "price": 232.0,
+    "airline": "FR",
+    "departure_at": "2027-02-04T12:40:00+01:00",
+    "return_at": null,
+    "transfers": 1,
+    "return_transfers": 0,
+    "origin_airport": "POZ",
+    "destination_airport": "VIE"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
     "origin": "POZ",
     "destination": "VIE",
     "price": 232.0,
@@ -3022,6 +4413,19 @@
     "return_transfers": 0,
     "origin_airport": "POZ",
     "destination_airport": "ALC"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
+    "origin": "POZ",
+    "destination": "ALC",
+    "price": 79.0,
+    "airline": "FR",
+    "departure_at": "2027-01-07T14:00:00+01:00",
+    "return_at": null,
+    "transfers": 0,
+    "return_transfers": 0,
+    "origin_airport": "POZ",
+    "destination_airport": "ALC"
    }
   ],
   "POZ-AGP|OW|any|all": [
@@ -3040,6 +4444,19 @@
    },
    {
     "checked_at": "2026-12-29T23:42:58+00:00",
+    "origin": "POZ",
+    "destination": "AGP",
+    "price": 97.0,
+    "airline": "FR",
+    "departure_at": "2027-01-08T16:10:00+01:00",
+    "return_at": null,
+    "transfers": 0,
+    "return_transfers": 0,
+    "origin_airport": "POZ",
+    "destination_airport": "AGP"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
     "origin": "POZ",
     "destination": "AGP",
     "price": 97.0,
@@ -3078,6 +4495,19 @@
     "return_transfers": 0,
     "origin_airport": "POZ",
     "destination_airport": "NAP"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
+    "origin": "POZ",
+    "destination": "NAP",
+    "price": 320.0,
+    "airline": "FR",
+    "departure_at": "2027-04-24T18:30:00+02:00",
+    "return_at": null,
+    "transfers": 1,
+    "return_transfers": 0,
+    "origin_airport": "POZ",
+    "destination_airport": "NAP"
    }
   ],
   "POZ-DUB|OW|any|all": [
@@ -3096,6 +4526,19 @@
    },
    {
     "checked_at": "2026-12-29T23:42:58+00:00",
+    "origin": "POZ",
+    "destination": "DUB",
+    "price": 163.0,
+    "airline": "FR",
+    "departure_at": "2027-03-22T08:00:00+01:00",
+    "return_at": null,
+    "transfers": 0,
+    "return_transfers": 0,
+    "origin_airport": "POZ",
+    "destination_airport": "DUB"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
     "origin": "POZ",
     "destination": "DUB",
     "price": 163.0,
@@ -3134,6 +4577,19 @@
     "return_transfers": 0,
     "origin_airport": "POZ",
     "destination_airport": "BUD"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
+    "origin": "POZ",
+    "destination": "BUD",
+    "price": 289.0,
+    "airline": "W9",
+    "departure_at": "2027-03-18T11:25:00+01:00",
+    "return_at": null,
+    "transfers": 1,
+    "return_transfers": 0,
+    "origin_airport": "POZ",
+    "destination_airport": "BUD"
    }
   ],
   "POZ-FNC|OW|any|all": [
@@ -3152,6 +4608,19 @@
    },
    {
     "checked_at": "2026-12-29T23:42:58+00:00",
+    "origin": "POZ",
+    "destination": "FNC",
+    "price": 473.0,
+    "airline": "SK",
+    "departure_at": "2027-01-05T05:50:00+01:00",
+    "return_at": null,
+    "transfers": 1,
+    "return_transfers": 0,
+    "origin_airport": "POZ",
+    "destination_airport": "FNC"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
     "origin": "POZ",
     "destination": "FNC",
     "price": 473.0,
@@ -3190,6 +4659,19 @@
     "return_transfers": 0,
     "origin_airport": "POZ",
     "destination_airport": "KEF"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
+    "origin": "POZ",
+    "destination": "REK",
+    "price": 379.0,
+    "airline": "W9",
+    "departure_at": "2027-04-01T11:30:00+02:00",
+    "return_at": null,
+    "transfers": 1,
+    "return_transfers": 0,
+    "origin_airport": "POZ",
+    "destination_airport": "KEF"
    }
   ],
   "POZ-OPO|OW|any|all": [
@@ -3218,6 +4700,19 @@
     "return_transfers": 0,
     "origin_airport": "POZ",
     "destination_airport": "OPO"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
+    "origin": "POZ",
+    "destination": "OPO",
+    "price": 100.0,
+    "airline": "FR",
+    "departure_at": "2027-01-10T12:40:00+01:00",
+    "return_at": null,
+    "transfers": 0,
+    "return_transfers": 0,
+    "origin_airport": "POZ",
+    "destination_airport": "OPO"
    }
   ],
   "POZ-PMI|OW|any|all": [
@@ -3236,6 +4731,19 @@
    },
    {
     "checked_at": "2026-12-29T23:42:58+00:00",
+    "origin": "POZ",
+    "destination": "PMI",
+    "price": 239.0,
+    "airline": "FR",
+    "departure_at": "2027-03-11T14:00:00+01:00",
+    "return_at": null,
+    "transfers": 1,
+    "return_transfers": 0,
+    "origin_airport": "POZ",
+    "destination_airport": "PMI"
+   },
+   {
+    "checked_at": "2026-12-30T06:37:31+00:00",
     "origin": "POZ",
     "destination": "PMI",
     "price": 239.0,
